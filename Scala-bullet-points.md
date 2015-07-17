@@ -6,3 +6,5 @@ One of the core values of functional programming is that functions should be fir
 
 Functions that accept other functions as parameters and/or use functions as return values are known as higher-order functions
 
+### If you're looking for basic scala syntax explanation
+https://twitter.github.io/scala_school/basics.html
