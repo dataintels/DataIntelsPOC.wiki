@@ -67,6 +67,11 @@ Capped collections
 
 2013 - 2.4
 
+No conversation required (records and objects conversation) in mongo DB
+
+Mongo db can be used for 
+
+to store, user accounts, forms data, content management system, geo data, application configurations and log data
 
 
 
